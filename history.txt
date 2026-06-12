@@ -1,0 +1,4 @@
+Temp=95.0, Vib=0.8, Pressure=100.0, Fault=Overheating
+Temp=75.0, Vib=1.8, Pressure=95.0, Fault=High Vibration
+Temp=70.0, Vib=0.5, Pressure=75.0, Fault=Low Pressure
+Temp=65.0, Vib=0.4, Pressure=100.0, Fault=Normal
